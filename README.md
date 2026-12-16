@@ -9,3 +9,6 @@ Toast, peanut butter, and a drizzle of honey: salty, sweet, and ready before the
 Three pantry staples, zero real cooking ambition, and a fridge light cast as the silent critic. Serve the recipe text with `OUTPUT_DIR=/tmp/out python3 main.py`.
 
 115 characters · sha256 `e410928c1a8c2ed780fbe93d6dedfc3a884062b31317fe6b04b127069ccf134d`
+
+Angle: maximum flavor for minimum effort, built entirely from things already in the kitchen.
+Trade-off: no cooking step is spelled out, because at 2 a.m. assembly is the whole recipe.
